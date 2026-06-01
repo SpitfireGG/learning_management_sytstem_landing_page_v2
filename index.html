@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NAATI EXCELLENCE ACADEMY — Learn the skills that shape your future</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+
+<!-- ============ PROMO BAR ============ -->
+<div class="promo" id="promo">
+  <span class="dot"></span>
+  <span>Winter intake is open — <b>30% off</b><span class="offer-tail"> your first course for early enrollers.</span></span>
+  <a href="#courses">Claim offer →</a>
+  <button class="x" aria-label="Dismiss" onclick="document.getElementById('promo').remove()">×</button>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-head" id="head">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img class="brand-logo" src="uploads/naatiLogo.png" alt="NAATI EXCELLENCE ACADEMY" height="38" style="mix-blend-mode:multiply" />
+    </a>
+    <nav class="nav-links">
+      <a href="#courses">Courses <svg class="caret" viewBox="0 0 12 12" fill="none"><path d="M3 5l3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+      <a href="#how">Mock Tests</a>
+      <a href="#blogs">Resources <svg class="caret" viewBox="0 0 12 12" fill="none"><path d="M3 5l3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+      <a href="#why">Why NAATI EXCELLENCE ACADEMY</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#" class="nav-login">Log in</a>
+      <a href="#courses" class="btn">Browse courses
+        <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <button class="zoom-tog" id="zoomTog" aria-label="Toggle zoom">100%</button>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <svg class="deco spark float" style="top:12%;left:46%;width:34px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.7 6 4.5 9.8 12 12-7.5 2.2-11.3 6-12 12-.7-6-4.5-9.8-12-12C7.5 9.8 11.3 6 12 0Z"/></svg>
+  <svg class="deco spark honey float s2" style="top:60%;right:48%;width:22px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.7 6 4.5 9.8 12 12-7.5 2.2-11.3 6-12 12-.7-6-4.5-9.8-12-12C7.5 9.8 11.3 6 12 0Z"/></svg>
+  <svg class="deco float s3" style="top:2%;right:6%;width:120px;color:var(--coral-tint)" viewBox="0 0 120 40" fill="none"><path d="M2 30C20 10 40 10 60 22s40 14 58-8" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 14"/></svg>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="hero-eyebrow reveal"><span class="chip chip-coral">★ 4.9/5 · 12,000+ learners</span></div>
+      <h1 class="reveal" data-d="1"><span class="hline">Learn the skills that</span><span class="hline">shape your <span class="swish">future<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M3 14C50 5 150 5 197 12"/></svg></span>.</span></h1>
+      <p class="lead reveal" data-d="2">From NAATI CCL and English exams to coding, design and business — NAATI EXCELLENCE ACADEMY pairs you with expert tutors and bite-sized courses you can actually finish around real life. Built in Australia, open to the world.</p>
+      <div class="hero-actions reveal" data-d="3">
+        <a href="#courses" class="btn btn-coral btn-lg">Browse courses
+          <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a href="#how" class="btn btn-ghost btn-lg">Take a free mock test
+          <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M5 3l8 5-8 5V3Z" fill="currentColor"/></svg></span>
+        </a>
+      </div>
+      <div class="hero-trust reveal" data-d="4">
+        <div class="avatars">
+          <span style="background:linear-gradient(135deg,#E1633A,#EFA73A)"></span>
+          <span style="background:linear-gradient(135deg,#5E7E5C,#9bbf86)"></span>
+          <span style="background:linear-gradient(135deg,#7A6557,#caa98f)"></span>
+          <span style="background:linear-gradient(135deg,#C44F2A,#E1633A)"></span>
+        </div>
+        <div class="t-txt">Joined by <b>2,400+ learners</b> this month<br>across 30+ countries</div>
+      </div>
+    </div>
+
+    <!-- RIGHT: visual + consultation form -->
+    <div class="hero-visual reveal" data-d="2">
+      <div class="consult" id="consult">
+        <div class="form-body">
+          <h3>Book a free consultation</h3>
+          <p class="sub">Tell us your goal — we'll map a study plan and recommend the right course in 15 minutes.</p>
+          <form id="consultForm" autocomplete="off">
+            <div class="field"><input type="text" name="name" placeholder="Full name" required /></div>
+            <div class="field"><input type="email" name="email" placeholder="Email address" required /></div>
+            <div class="field"><input type="tel" name="phone" placeholder="Phone (optional)" /></div>
+            <div class="field">
+              <select name="goal" required onchange="this.classList.toggle('filled', !!this.value)">
+                <option value="" disabled selected>What do you want to learn?</option>
+                <option>NAATI CCL / Languages</option>
+                <option>PTE / IELTS English</option>
+                <option>Technology &amp; Coding</option>
+                <option>Business &amp; Finance</option>
+                <option>Design &amp; Creative</option>
+                <option>Still exploring</option>
+              </select>
+              <svg class="sel-caret" width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="M3 5l3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <button type="submit" class="btn btn-coral btn-block btn-lg">Get my free plan
+              <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </form>
+          <div class="fineprint">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 1l5 2v4c0 3.5-2.3 6.5-5 8-2.7-1.5-5-4.5-5-8V3l5-2Z" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 8l1.7 1.7L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            No spam, ever. Your details stay private.
+          </div>
+        </div>
+        <div class="ok">
+          <div class="check"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>You're all set! 🎉</h3>
+          <p class="sub">A NAATI EXCELLENCE ACADEMY advisor will reach out within one business day with your personalised plan.</p>
+        </div>
+      </div>
+      <div class="float-card fc-a float">
+        <div class="fi" style="background:var(--leaf-tint);color:var(--leaf)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 13l4 4 14-14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="big">95%</div><div class="sm">First-attempt pass rate</div></div>
+      </div>
+      <div class="float-card fc-b float s2">
+        <div class="fi" style="background:var(--honey-tint);color:#9a6712"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 7l10-5 10 5-10 5L2 7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <div><div class="big">320+</div><div class="sm">Courses &amp; live classes</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST MARQUEE ============ -->
+<section class="trust">
+  <div class="wrap">
+    <p class="label">Learners from <b>30+ countries</b> are building their future with NAATI EXCELLENCE ACADEMY</p>
+  </div>
+  <div class="marquee">
+    <div class="marquee-track" id="flagTrack"></div>
+  </div>
+</section>
+
+<!-- ============ POPULAR COURSES ============ -->
+<section class="section" id="courses">
+  <svg class="deco spark honey float" style="top:8%;right:8%;width:26px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.7 6 4.5 9.8 12 12-7.5 2.2-11.3 6-12 12-.7-6-4.5-9.8-12-12C7.5 9.8 11.3 6 12 0Z"/></svg>
+  <div class="wrap">
+    <div class="head-block center reveal">
+      <span class="eyebrow center">Popular right now</span>
+      <h2 style="margin-top:14px">Courses students <span class="hl">love</span> to learn</h2>
+      <p class="lead">Hand-picked, outcome-focused programs taught by certified tutors. Filter by what you're chasing.</p>
+    </div>
+    <div class="tabs reveal" id="courseTabs">
+      <button class="tab on" data-cat="all">All courses</button>
+      <button class="tab" data-cat="test">Test Prep</button>
+      <button class="tab" data-cat="lang">Languages</button>
+      <button class="tab" data-cat="tech">Technology</button>
+      <button class="tab" data-cat="biz">Business</button>
+      <button class="tab" data-cat="design">Creative</button>
+    </div>
+    <div class="course-grid" id="courseGrid"></div>
+    <div class="courses-cta reveal">
+      <a href="#" class="btn btn-lg">Explore all 320 courses
+        <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section steps-sec" id="how">
+  <svg class="deco float s2" style="top:8%;right:4%;width:90px;color:#fff;opacity:.6" viewBox="0 0 120 40" fill="none"><path d="M2 20C20 4 40 36 60 20s40-16 58 0" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 12"/></svg>
+  <div class="wrap howgrid">
+    <div class="how-visual reveal">
+      <image-slot id="how-photo" placeholder="Drop a student-learning photo" shape="rounded" radius="36"></image-slot>
+      <div class="float-card float" style="bottom:8%;left:-7%">
+        <div class="fi" style="background:var(--coral-tint);color:var(--coral-deep)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 7l10-5 10 5-10 5L2 7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <div><div class="big">Step 1 of 4</div><div class="sm">Free to start today</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="head-block reveal">
+        <span class="eyebrow">How it works</span>
+        <h2 style="margin-top:14px">Start your learning journey <span class="hl">today</span></h2>
+        <p class="lead">Four simple steps from curious to credentialed. No credit card to begin.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal" data-d="1"><div class="num">01</div><div><h3>Sign up or register</h3><p>Create your free account in under a minute — email, Google or a magic link. No card needed.</p></div></div>
+        <div class="step reveal" data-d="2"><div class="num">02</div><div><h3>Complete your profile</h3><p>Tell us your goal and current level so we can tailor the right path and pace for you.</p></div></div>
+        <div class="step reveal" data-d="3"><div class="num">03</div><div><h3>Choose your courses</h3><p>Browse 320+ courses and live classes, then enrol in the programs that match your goal.</p></div></div>
+        <div class="step reveal" data-d="4"><div class="num">04</div><div><h3>Learn &amp; track progress</h3><p>Access lessons anywhere, take mock tests, and watch your progress climb toward results.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE (dark) ============ -->
+<section class="section why" id="why">
+  <svg class="deco spark honey float" style="top:14%;left:5%;width:30px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.7 6 4.5 9.8 12 12-7.5 2.2-11.3 6-12 12-.7-6-4.5-9.8-12-12C7.5 9.8 11.3 6 12 0Z"/></svg>
+  <svg class="deco spin-slow" style="bottom:10%;right:6%;width:60px;color:rgba(239,167,58,.3)" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 5"/></svg>
+  <div class="wrap">
+    <div class="head-block center reveal">
+      <span class="eyebrow center">Why NAATI EXCELLENCE ACADEMY</span>
+      <h2 style="margin-top:14px">Built to get you to the <span class="hl-honey">finish line</span></h2>
+      <p class="lead">Everything is designed around one thing: real outcomes — passes, portfolios, promotions and PR points.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat reveal" data-d="1">
+        <div class="fi" style="background:var(--coral-tint);color:var(--coral-deep)"><svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="18" r="3" stroke="currentColor" stroke-width="2"/></svg></div>
+        <h3>Learn anywhere, anytime</h3>
+        <p>Mobile, tablet or desktop — pick up exactly where you left off, online or off.</p>
+      </div>
+      <div class="feat reveal" data-d="2">
+        <div class="fi" style="background:var(--honey-tint);color:#9a6712"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 5 5.5.8-4 3.9 1 5.5L12 20l-5 2.1 1-5.5-4-3.9 5.5-.8L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3>Expert certified tutors</h3>
+        <p>Every course is built and taught by accredited, industry-experienced instructors.</p>
+      </div>
+      <div class="feat reveal" data-d="3">
+        <div class="fi" style="background:var(--leaf-tint);color:var(--leaf)"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-8-4.5-8-11a8 8 0 0116 0c0 6.5-8 11-8 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 11l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Reach your goal faster</h3>
+        <p>Structured paths, mock tests and feedback loops cut wasted study time in half.</p>
+      </div>
+      <div class="feat reveal" data-d="4">
+        <div class="fi" style="background:rgba(255,255,255,.1);color:var(--honey)"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 8a9 9 0 0118 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3>95% first-attempt success</h3>
+        <p>Our learners pass on the first go far more often than the national average.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SUCCESS / STATS ============ -->
+<section class="section success" id="success">
+  <div class="wrap">
+    <div class="head-block center reveal">
+      <span class="eyebrow center">Proven results</span>
+      <h2 style="margin-top:14px">Success you can <span class="hl">measure</span></h2>
+      <p class="lead">Numbers from real learners who started exactly where you are now.</p>
+    </div>
+    <div class="statbar">
+      <div class="stat reveal" data-d="1"><div class="n" data-count="12000" data-suffix="+">0</div><div class="l">Learners enrolled</div></div>
+      <div class="stat reveal" data-d="2"><div class="n" data-count="95" data-suffix="%">0</div><div class="l">First-attempt pass rate</div></div>
+      <div class="stat reveal" data-d="3"><div class="n" data-count="320" data-suffix="+">0</div><div class="l">Courses &amp; live classes</div></div>
+      <div class="stat reveal" data-d="4"><div class="n" data-count="4.9" data-suffix="/5" data-decimals="1">0</div><div class="l">Average learner rating</div></div>
+    </div>
+    <div class="certs">
+      <div class="cert reveal" data-d="1"><image-slot id="cert-1" placeholder="Result / certificate" shape="rounded" radius="10"></image-slot><span class="tag chip chip-coral">NAATI CCL · Passed</span></div>
+      <div class="cert reveal" data-d="2"><image-slot id="cert-2" placeholder="Result / certificate" shape="rounded" radius="10"></image-slot><span class="tag chip chip-honey">PTE · 90/90</span></div>
+      <div class="cert reveal" data-d="3"><image-slot id="cert-3" placeholder="Result / certificate" shape="rounded" radius="10"></image-slot><span class="tag chip chip-leaf">Diploma · Distinction</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section" id="reviews">
+  <svg class="deco spark float s3" style="top:6%;left:3%;width:24px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.7 6 4.5 9.8 12 12-7.5 2.2-11.3 6-12 12-.7-6-4.5-9.8-12-12C7.5 9.8 11.3 6 12 0Z"/></svg>
+  <div class="wrap">
+    <div class="testi-head reveal">
+      <div class="head-block">
+        <span class="eyebrow">Loved by learners</span>
+        <h2 style="margin-top:14px">Real reviews from <span class="hl">real students</span></h2>
+      </div>
+      <div class="rate-pill">
+        <div class="stars">★★★★★</div>
+        <div><div class="score">4.9</div></div>
+        <div style="font-size:.84rem;color:var(--ink-soft);line-height:1.3">from <b style="color:var(--ink)">2,800+</b><br>verified reviews</div>
+      </div>
+    </div>
+    <div class="testi-row" id="testiRow"></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section faq-sec" id="faq">
+  <div class="wrap faqgrid">
+    <div class="faq-aside">
+      <div class="head-block reveal">
+        <span class="eyebrow">Your questions, answered</span>
+        <h2 style="margin-top:14px">Frequently asked <span class="hl">questions</span></h2>
+        <p class="lead">Everything you need to know before you enrol. Still curious? We're one message away.</p>
+      </div>
+      <a href="#consult" class="btn reveal">Talk to an advisor
+        <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <div class="help reveal">
+        <h3>Prefer to chat?</h3>
+        <p>Our friendly support team replies within a few hours, 7 days a week.</p>
+        <a href="#" class="link-arrow"><span class="__cf_email__" data-cfemail="99eaece9e9f6ebedd9f7f8edf0edecedf6ebb7faf6f4">[email&#160;protected]</span> <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ BLOGS ============ -->
+<section class="section" id="blogs">
+  <div class="wrap">
+    <div class="testi-head reveal">
+      <div class="head-block">
+        <span class="eyebrow">From the journal</span>
+        <h2 style="margin-top:14px">Latest <span class="hl">guides &amp; tips</span></h2>
+      </div>
+      <a href="#" class="link-arrow">View all articles <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="blog-grid" id="blogGrid"></div>
+  </div>
+</section>
+
+<!-- ============ VIDEOS ============ -->
+<section class="section vid-sec" id="videos">
+  <svg class="deco spark honey float" style="top:12%;right:6%;width:28px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.7 6 4.5 9.8 12 12-7.5 2.2-11.3 6-12 12-.7-6-4.5-9.8-12-12C7.5 9.8 11.3 6 12 0Z"/></svg>
+  <div class="wrap">
+    <div class="testi-head reveal">
+      <div class="head-block">
+        <span class="eyebrow">Watch &amp; learn</span>
+        <h2 style="margin-top:14px">Check out our <span class="hl-honey">latest videos</span></h2>
+      </div>
+      <a href="#" class="btn btn-coral">Visit our channel
+        <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+    <div class="vid-grid" id="vidGrid"></div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final">
+  <div class="wrap">
+    <div class="final-card reveal">
+      <svg class="deco spark float" style="top:16%;left:9%;width:34px;color:#fff" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.7 6 4.5 9.8 12 12-7.5 2.2-11.3 6-12 12-.7-6-4.5-9.8-12-12C7.5 9.8 11.3 6 12 0Z"/></svg>
+      <svg class="deco spark float s2" style="bottom:18%;right:11%;width:24px;color:#fff" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.7 6 4.5 9.8 12 12-7.5 2.2-11.3 6-12 12-.7-6-4.5-9.8-12-12C7.5 9.8 11.3 6 12 0Z"/></svg>
+      <span class="chip" style="background:rgba(255,255,255,.2);color:#fff;box-shadow:none">🎓 Start free today</span>
+      <h2 style="margin-top:18px">Ready to build a future you're proud of?</h2>
+      <p class="lead">Join 12,000+ learners growing their skills with NAATI EXCELLENCE ACADEMY. Your first course is on us for the first lesson — no card required.</p>
+      <div class="actions">
+        <a href="#courses" class="btn btn-light btn-lg">Browse courses
+          <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a href="#consult" class="btn btn-lg" style="--bg:var(--ink);--fg:#fff">Book a free consultation
+          <span class="ic"><svg viewBox="0 0 16 16" fill="none"><path d="M5 3l8 5-8 5V3Z" fill="currentColor"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="brand" href="#top">
+          <img class="brand-logo" src="uploads/naatiLogo.png" alt="NAATI EXCELLENCE ACADEMY" height="52" />
+        </a>
+        <p class="foot-about">Australia's friendliest learning platform — expert-led courses, mock tests and live classes that help you reach real outcomes.</p>
+        <div class="foot-contact">
+          <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.8"/></svg> <span class="__cf_email__" data-cfemail="640c0108080b240a05100d1011100b164a070b09">[email&#160;protected]</span></a>
+          <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> +61 2 8000 0000</a>
+          <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg> Melbourne, VIC · Australia</a>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V7c0-1 .5-1.5 1.5-1.5H17V2h-2.5C12 2 11 3.5 11 6v3H8v3h3v9h3v-9h2.5l.5-3H14Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1.2" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="4" stroke="currentColor" stroke-width="1.8"/><path d="M10 9l5 3-5 3V9Z" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 102.5 6 2.5 2.5 0 004.98 3.5ZM3 8h4v13H3V8Zm6 0h3.8v1.8h.05c.53-1 1.83-2.05 3.77-2.05C20.4 7.75 22 9.5 22 13v8h-4v-7c0-1.7-.6-2.85-2.1-2.85-1.15 0-1.83.77-2.13 1.5-.11.27-.14.65-.14 1V21H9V8Z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Courses</h4>
+        <ul>
+          <li><a href="#">NAATI CCL</a></li>
+          <li><a href="#">PTE &amp; IELTS</a></li>
+          <li><a href="#">Technology &amp; Coding</a></li>
+          <li><a href="#">Business &amp; Finance</a></li>
+          <li><a href="#">Design &amp; Creative</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Become a tutor</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Free mock tests</a></li>
+          <li><a href="#">Study guides</a></li>
+          <li><a href="#">Vocabulary lists</a></li>
+          <li><a href="#">Help centre</a></li>
+          <li><a href="#">Refund policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NAATI EXCELLENCE ACADEMY. All rights reserved.</span>
+      <div class="links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="image-slot.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
